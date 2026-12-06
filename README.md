@@ -1,6 +1,6 @@
 # LLM Mini Project
 
-A Python mini project that connects to the Groq API and uses a language model to work with a job description and resume information.
+A Python mini project helps HR teams compare resumes with a job description and shortlist candidates whose experience and skills best match the role, connects to the Groq API and uses a language model to work with a job description and resume information.
 
 ## About
 
